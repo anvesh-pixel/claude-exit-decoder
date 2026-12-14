@@ -1,0 +1,16 @@
+{
+  "name": "claude-exit-decoder",
+  "owner": {
+    "name": "anvesh-pixel"
+  },
+  "metadata": {
+    "description": "Explains opaque exit and crash codes (0xC0000135 DLL not found, 0xC0000005 access violation, 740 needs admin, 137 killed) to Claude and under the tool row."
+  },
+  "plugins": [
+    {
+      "name": "exit-decoder",
+      "source": "./",
+      "description": "Explains opaque exit and crash codes (0xC0000135 DLL not found, 0xC0000005 access violation, 740 needs admin, 137 killed) to Claude and under the tool row."
+    }
+  ]
+}

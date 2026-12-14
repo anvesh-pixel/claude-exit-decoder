@@ -1,0 +1,10 @@
+{
+  "name": "exit-decoder",
+  "version": "0.1.0",
+  "description": "Explains opaque exit and crash codes (0xC0000135 DLL not found, 0xC0000005 access violation, 740 needs admin, 137 killed) to Claude and under the tool row.",
+  "author": { "name": "anvesh-pixel" },
+  "repository": "https://github.com/anvesh-pixel/claude-exit-decoder",
+  "license": "MIT",
+  "keywords": ["claude-code", "mod", "windows", "exit-code", "ntstatus"],
+  "types": "./types/index.d.ts"
+}
