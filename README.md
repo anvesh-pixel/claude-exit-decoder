@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Exit Decoder: explains what cryptic crash codes mean"></p>
+
 # exit-decoder
 
 A [Claude Code](https://claude.com/claude-code) mod that explains opaque exit and crash codes. When a command fails with a code like `-1073741515`, `3221225477`, `53` or `137`, exit-decoder writes what it means under the tool call and tells Claude.
@@ -62,3 +64,7 @@ The decoder (`hooks/decode.ts`) is pure, so its tests call it directly.
 ## License
 
 MIT
+
+---
+
+Made by [Anveshh](https://github.com/anvesh-pixel). See my other little helpers there.
